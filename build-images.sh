@@ -21,9 +21,9 @@ corepack_version=0.36.0
 # renovate: datasource=docker depName=inovector/mixpost
 mixpost_image="docker.io/inovector/mixpost:v2.6.0"
 # renovate: datasource=docker depName=mariadb
-mariadb_image="library/mariadb:13.1.2"
+mariadb_image="docker.io/mariadb:13.1.2"
 # renovate: datasource=docker depName=redis
-redis_image="library/redis:8.12.2"
+redis_image="docker.io/redis:8.12.2"
 
 # Create a new empty container image
 container=$(buildah from scratch)
